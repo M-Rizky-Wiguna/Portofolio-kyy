@@ -36,6 +36,7 @@ export const profile = {
       url: "https://www.instagram.com/ikyy_wgn",
     },
     { label: "Email", icon: "mail", url: "mailto:axlerrr@gmail.com" },
+    { label: "Tiktok", icon: "Tiktok", url:"tiktok.com/@kyy"}
   ],
   stats: [
     { value: "3+", label: "Tahun belajar & membangun" },
